@@ -1,0 +1,6 @@
+{
+  "name": "عيادة نعمة — NIEMA CLINIC",
+  "description": "منصة عيادة نعمة في البليدة لاستكشاف التخصصات الطبية وحجز المواعيد — NIEMA CLINIC Blida.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

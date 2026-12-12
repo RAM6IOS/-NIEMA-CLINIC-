@@ -1,0 +1,681 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>عيادة نعمة — NIEMA CLINIC | طلب موعد طبي</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d3954704c1ef0057===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#245B50',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#164F45',
+        'secondary': '#8FA99A',
+        'on-secondary': '#082016',
+        'background': '#FAFAF7',
+        'on-background': '#242B29',
+        'surface': '#FFFFFF',
+        'on-surface': '#242B29',
+        'surface-container': '#EBF2EF',
+        'on-surface-variant': '#414846',
+        'soft-mint': '#E7F0EA',
+        'on-soft-mint': '#164F45',
+        'outline': '#8B928F',
+        'outline-variant': '#DDE4E1',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'success': '#164F45',
+        'on-success': '#FFFFFF',
+        'success-container': '#E7F0EA',
+        'on-success-container': '#00201A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        'section': '80px',
+      },
+      fontFamily: {
+        'display': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'title': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'french-body': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    html[lang="fr"] body { font-family: "Inter", "IBM Plex Sans Arabic", sans-serif; }
+    html[lang="fr"] h1, html[lang="fr"] h2, html[lang="fr"] h3, html[lang="fr"] h4 { font-family: "Inter", "IBM Plex Sans Arabic", sans-serif; }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body antialiased selection:bg-soft-mint selection:text-on-soft-mint">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Header -->
+    <header class="bg-surface border-b border-outline-variant sticky top-0 z-50">
+      <div class="max-w-7xl mx-auto px-md md:px-xl h-20 flex items-center justify-between gap-md">
+        <a href="../home/Home.html" class="flex items-center gap-md shrink-0 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+          <div class="w-11 h-11 rounded border border-dashed border-secondary bg-soft-mint flex items-center justify-center shrink-0" title="مساحة مخصصة للشعار الرسمي للعيادة / Emplacement réservé au logo officiel">
+            <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">local_hospital</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-on-surface leading-tight" data-i18n="brandName" data-design-text-token="title-md">عيادة نعمة</span>
+            <span class="font-label text-label-sm text-on-surface-variant tracking-wide" data-i18n="brandSub" data-design-text-token="label-sm">NIEMA CLINIC • Blida</span>
+          </div>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-xl" aria-label="التنقل الرئيسي / Navigation principale">
+          <a href="../home/Home.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change py-xs" data-i18n="navHome" data-design-text-token="label-lg">الرئيسية</a>
+          <a href="../specialties/Specialties.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change py-xs" data-i18n="navSpecialties" data-design-text-token="label-lg">التخصصات</a>
+          <a href="../home/Home.html#about" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change py-xs" data-i18n="navAbout" data-design-text-token="label-lg">عن العيادة</a>
+          <a href="../contact/Contact.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change py-xs" data-i18n="navContact" data-design-text-token="label-lg">اتصل بنا</a>
+        </nav>
+
+        <div class="flex items-center gap-sm md:gap-md">
+          <div class="inline-flex items-center rounded-full bg-surface-container p-xs border border-outline-variant" role="group" aria-label="اختيار اللغة / Choix de la langue">
+            <button type="button" id="btn-lang-ar" onclick="setLanguage(&#39;ar&#39;)" class="px-md py-xs rounded-full font-label text-label-sm bg-primary text-on-primary transition-colors duration-state-change cursor-pointer" aria-pressed="true">AR</button>
+            <button type="button" id="btn-lang-fr" onclick="setLanguage(&#39;fr&#39;)" class="px-md py-xs rounded-full font-label text-label-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change cursor-pointer" aria-pressed="false">FR</button>
+          </div>
+
+          <a href="../appointment/Appointment.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-sm px-lg py-sm rounded bg-primary text-on-primary hover:bg-primary-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-i18n="navCta" data-design-text-token="label-lg">احجز موعداً</span>
+          </a>
+
+          <button type="button" id="mobile-menu-toggle" onclick="toggleMobileMenu()" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="القائمة / Menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded bg-surface text-on-surface border border-outline-variant hover:bg-soft-mint transition-colors duration-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="lg:hidden border-t border-outline-variant bg-surface px-md py-lg" hidden>
+        <nav class="flex flex-col gap-md">
+          <a href="../home/Home.html" class="font-label text-label-lg text-on-surface-variant py-xs" data-i18n="navHome">الرئيسية</a>
+          <a href="../specialties/Specialties.html" class="font-label text-label-lg text-on-surface-variant py-xs" data-i18n="navSpecialties">التخصصات</a>
+          <a href="../home/Home.html#about" class="font-label text-label-lg text-on-surface-variant py-xs" data-i18n="navAbout">عن العيادة</a>
+          <a href="../contact/Contact.html" class="font-label text-label-lg text-on-surface-variant py-xs" data-i18n="navContact">اتصل بنا</a>
+          <a href="../appointment/Appointment.html" class="inline-flex items-center justify-center px-lg py-md rounded bg-primary text-on-primary font-label text-label-lg mt-sm" data-i18n="navCta">احجز موعداً</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Page Intro -->
+      <section class="bg-surface border-b border-outline-variant py-2xl">
+        <div class="max-w-7xl mx-auto px-md md:px-xl flex flex-col gap-md">
+          <div class="inline-flex items-center gap-sm self-start px-md py-xs rounded-full bg-soft-mint text-on-soft-mint">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">calendar_month</span>
+            <span class="font-label text-label-md" data-i18n="pageEyebrow">نموذج أولي تفاعلي — Prototype</span>
+          </div>
+          <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-i18n="pageTitle" data-design-text-token="display-lg">طلب موعد طبي</h1>
+          <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty" data-i18n="pageIntro" data-design-text-token="body-lg">
+            املأ المعلومات التالية، وسيتواصل معك فريق العيادة لتأكيد تفاصيل الموعد.
+          </p>
+        </div>
+      </section>
+
+      <!-- Appointment Form + Info -->
+      <section class="max-w-7xl mx-auto px-md md:px-xl py-2xl md:py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-xl items-start">
+
+          <!-- Main Form Card -->
+          <div class="lg:col-span-8 bg-surface rounded-lg border border-outline-variant p-lg md:p-2xl shadow-sm">
+            <!-- Success State -->
+            <div id="form-success-state" class="flex flex-col items-start gap-lg p-xl rounded-md bg-success-container border border-outline-variant" hidden>
+              <div class="w-12 h-12 rounded-full bg-success text-on-success flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">check_circle</span>
+              </div>
+              <div class="flex flex-col gap-sm">
+                <h2 class="font-headline text-headline-md text-on-success-container" data-i18n="successTitle">تم استلام طلب الموعد</h2>
+                <p class="font-body text-body-lg text-on-success-container" data-i18n="successMsg">
+                  تم إرسال طلبك بنجاح. سيتواصل معك فريق العيادة لتأكيد الموعد.
+                </p>
+                <div id="summary-box" class="mt-sm p-md rounded bg-surface border border-outline-variant text-body-sm text-on-surface-variant flex flex-col gap-xs"></div>
+              </div>
+              <button type="button" onclick="resetFormState()" class="inline-flex items-center gap-sm px-lg py-sm rounded bg-primary text-on-primary hover:bg-primary-hover transition-colors duration-state-change font-label text-label-lg cursor-pointer">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">refresh</span>
+                <span data-i18n="newRequestBtn">تقديم طلب آخر</span>
+              </button>
+            </div>
+
+            <!-- Simulated Error Banner -->
+            <div id="form-error-banner" class="mb-lg p-md rounded bg-error-container text-on-error-container border border-error flex items-start gap-sm" role="alert" hidden>
+              <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">error</span>
+              <div class="flex flex-col gap-xs">
+                <p class="font-label text-label-lg" data-i18n="errorBannerTitle">تعذر إرسال الطلب</p>
+                <p class="font-body text-body-sm" data-i18n="errorBannerDesc">يرجى التحقق من الحقول المحددة باللون الأحمر والمحاولة مرة أخرى.</p>
+              </div>
+            </div>
+
+            <!-- Form -->
+            <form id="appointment-form" novalidate class="flex flex-col gap-lg">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+                <!-- Full Name -->
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-xs w-full">
+                  <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">
+                    <span data-i18n="labelName">الاسم الكامل</span>
+                    <span class="text-error" aria-hidden="true">*</span>
+                  </span>
+                  <input id="input-name" name="fullName" type="text" required placeholder="مثال: أمين بن علي" data-placeholder-ar="مثال: أمين بن علي" data-placeholder-fr="Ex : Amine Benali" aria-describedby="error-name" class="w-full rounded border border-outline-variant bg-surface px-md py-sm text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-soft-mint focus:outline-none transition-colors duration-state-change">
+                  <span id="error-name" role="alert" class="font-body text-body-sm text-error" hidden></span>
+                </label>
+
+                <!-- Phone Number -->
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-xs w-full">
+                  <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">
+                    <span data-i18n="labelPhone">رقم الهاتف</span>
+                    <span class="text-error" aria-hidden="true">*</span>
+                  </span>
+                  <input id="input-phone" name="phone" type="tel" inputmode="tel" dir="ltr" required placeholder="0550 09 34 02" aria-describedby="error-phone" class="w-full rounded border border-outline-variant bg-surface px-md py-sm text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-soft-mint focus:outline-none transition-colors duration-state-change tabular-nums">
+                  <span id="error-phone" role="alert" class="font-body text-body-sm text-error" hidden></span>
+                </label>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+                <!-- Specialty -->
+                <label class="flex flex-col gap-xs w-full">
+                  <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">
+                    <span data-i18n="labelSpecialty">التخصص الطبي</span>
+                    <span class="text-error" aria-hidden="true">*</span>
+                  </span>
+                  <select id="input-specialty" name="specialty" required aria-describedby="error-specialty" class="w-full rounded border border-outline-variant bg-surface px-md py-sm text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-soft-mint focus:outline-none transition-colors duration-state-change">
+                    <option value data-i18n="optSelect">اختر التخصص الطبي...</option>
+                    <option value="general" data-i18n="optGeneral">الطب العام — Médecine générale</option>
+                    <option value="pediatrics" data-i18n="optPediatrics">طب الأطفال — Pédiatrie</option>
+                    <option value="orthopedics" data-i18n="optOrthopedics">جراحة العظام — Orthopédie</option>
+                    <option value="dental" data-i18n="optDental">طب الأسنان — Médecine dentaire</option>
+                    <option value="surgery" data-i18n="optSurgery">الجراحة العامة — Chirurgie générale</option>
+                  </select>
+                  <span id="error-specialty" role="alert" class="font-body text-body-sm text-error" hidden></span>
+                </label>
+
+                <!-- Preferred Date -->
+                <label class="flex flex-col gap-xs w-full">
+                  <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">
+                    <span data-i18n="labelDate">التاريخ المفضل</span>
+                    <span class="text-error" aria-hidden="true">*</span>
+                  </span>
+                  <input id="input-date" name="preferredDate" type="date" required aria-describedby="error-date" class="w-full rounded border border-outline-variant bg-surface px-md py-sm text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-soft-mint focus:outline-none transition-colors duration-state-change tabular-nums">
+                  <span id="error-date" role="alert" class="font-body text-body-sm text-error" hidden></span>
+                </label>
+              </div>
+
+              <!-- Preferred Time Period -->
+              <div class="flex flex-col gap-xs">
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">
+                  <span data-i18n="labelPeriod">الفترة المناسبة</span>
+                  <span class="text-error" aria-hidden="true">*</span>
+                </span>
+                <div class="grid grid-cols-2 gap-md">
+                  <label class="flex items-center gap-sm p-md rounded border border-outline-variant bg-background cursor-pointer hover:border-primary transition-colors duration-state-change">
+                    <input type="radio" name="timePeriod" value="morning" checked class="text-primary focus:ring-primary">
+                    <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">wb_sunny</span>
+                    <span class="font-label text-label-lg text-on-surface" data-i18n="periodMorning">صباحاً</span>
+                  </label>
+                  <label class="flex items-center gap-sm p-md rounded border border-outline-variant bg-background cursor-pointer hover:border-primary transition-colors duration-state-change">
+                    <input type="radio" name="timePeriod" value="afternoon" class="text-primary focus:ring-primary">
+                    <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">wb_twilight</span>
+                    <span class="font-label text-label-lg text-on-surface" data-i18n="periodAfternoon">مساءً</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Optional Message -->
+              <label class="flex flex-col gap-xs w-full">
+                <span class="font-label text-label-md text-on-surface" data-i18n="labelMessage" data-design-text-token="label-md">رسالة إضافية (اختياري)</span>
+                <textarea id="input-message" name="message" rows="3" placeholder="يمكنك إضافة أي ملاحظة تنظيمية حول التوقيت المناسب..." data-placeholder-ar="يمكنك إضافة أي ملاحظة تنظيمية حول التوقيت المناسب..." data-placeholder-fr="Vous pouvez ajouter une précision utile concernant vos disponibilités..." class="w-full rounded border border-outline-variant bg-surface px-md py-sm text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-soft-mint focus:outline-none transition-colors duration-state-change"></textarea>
+                <span class="font-body text-body-sm text-on-surface-variant" data-i18n="messageHint">يرجى عدم إرسال أي معلومات طبية حساسة أو تشخيصات عبر هذا النموذج.</span>
+              </label>
+
+              <!-- Privacy Note -->
+              <div class="flex items-start gap-sm p-md rounded bg-soft-mint border border-outline-variant">
+                <span class="material-symbols-outlined text-title-md text-primary shrink-0" aria-hidden="true">verified_user</span>
+                <p class="font-body text-body-sm text-on-soft-mint" data-i18n="privacyNote">
+                  سيتم استخدام المعلومات المقدمة للتواصل معك بخصوص طلب الموعد فقط.
+                </p>
+              </div>
+
+              <!-- Submit Row -->
+              <div class="flex flex-wrap items-center justify-between gap-md pt-sm">
+                <button type="submit" id="submit-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-sm px-2xl py-md rounded bg-primary text-on-primary hover:bg-primary-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change cursor-pointer">
+                  <span id="submit-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                  <span id="submit-label" class="font-label text-label-lg" data-i18n="submitBtn" data-design-text-token="label-lg">إرسال طلب الموعد</span>
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Side Info Column -->
+          <aside class="lg:col-span-4 flex flex-col gap-lg">
+            <article class="bg-surface rounded-md border border-outline-variant p-lg shadow-sm flex flex-col gap-md">
+              <div class="w-11 h-11 rounded bg-soft-mint text-on-soft-mint flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">support_agent</span>
+              </div>
+              <h2 class="font-title text-title-lg text-on-surface" data-i18n="side1Title">كيف يتم تأكيد الموعد؟</h2>
+              <p class="font-body text-body-sm text-on-surface-variant text-balance" data-i18n="side1Desc">
+                هذا النموذج يرسل طلب موعد مبدئي. يقوم فريق الاستقبال بمراجعة الطلب والاتصال بكم هاتفياً لتأكيد الموعد النهائي حسب التوافر.
+              </p>
+            </article>
+
+            <article class="bg-surface rounded-md border border-outline-variant p-lg shadow-sm flex flex-col gap-md">
+              <div class="w-11 h-11 rounded bg-soft-mint text-on-soft-mint flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">call</span>
+              </div>
+              <h2 class="font-title text-title-lg text-on-surface" data-i18n="side2Title">التواصل الهاتفي المباشر</h2>
+              <p class="font-body text-body-sm text-on-surface-variant" data-i18n="side2Desc">يمكنكم أيضاً التواصل مع الاستقبال عبر الرقم الأولي:</p>
+              <a href="tel:0550093402" dir="ltr" class="font-headline text-title-lg text-primary hover:text-primary-hover tabular-nums">0550 09 34 02</a>
+            </article>
+          </aside>
+
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-surface border-t border-outline-variant">
+      <div class="max-w-7xl mx-auto px-md md:px-xl py-2xl">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-xl pb-xl border-b border-outline-variant">
+          <div class="flex flex-col gap-md">
+            <div class="flex items-center gap-sm">
+              <div class="w-9 h-9 rounded border border-dashed border-secondary bg-soft-mint flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">local_hospital</span>
+              </div>
+              <span class="font-headline text-title-md text-on-surface" data-i18n="brandName">عيادة نعمة</span>
+            </div>
+            <p class="font-body text-body-sm text-on-surface-variant" data-i18n="footerDesc">
+              تجربة رقمية مخصصة لتسهيل التعرف على تخصصات العيادة وطلب المواعيد الطبية في البليدة.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-sm">
+            <h3 class="font-title text-title-md text-on-surface mb-xs" data-i18n="footerNavTitle">روابط سريعة</h3>
+            <a href="../home/Home.html" class="font-body text-body-sm text-on-surface-variant hover:text-primary" data-i18n="navHome">الرئيسية</a>
+            <a href="../specialties/Specialties.html" class="font-body text-body-sm text-on-surface-variant hover:text-primary" data-i18n="navSpecialties">التخصصات</a>
+            <a href="../appointment/Appointment.html" class="font-body text-body-sm text-on-surface-variant hover:text-primary" data-i18n="navCta">احجز موعداً</a>
+            <a href="../contact/Contact.html" class="font-body text-body-sm text-on-surface-variant hover:text-primary" data-i18n="navContact">اتصل بنا</a>
+          </div>
+
+          <div class="flex flex-col gap-sm">
+            <h3 class="font-title text-title-md text-on-surface mb-xs" data-i18n="footerContactTitle">معلومات التواصل</h3>
+            <p class="font-body text-body-sm text-on-surface-variant flex items-center gap-xs">
+              <span class="material-symbols-outlined text-label-lg text-primary" aria-hidden="true">call</span>
+              <a href="tel:0550093402" class="hover:text-primary tabular-nums" dir="ltr">0550 09 34 02</a>
+            </p>
+            <p class="font-body text-body-sm text-on-surface-variant flex items-center gap-xs">
+              <span class="material-symbols-outlined text-label-lg text-primary shrink-0" aria-hidden="true">location_on</span>
+              <span dir="ltr">126 Avenue Kritli Mokhtar, Montpensier, Blida</span>
+            </p>
+            <span class="font-label text-label-sm text-on-surface-variant" data-i18n="footerPrelim">* بيانات أولية قيد التأكيد</span>
+          </div>
+
+          <div class="flex flex-col gap-sm">
+            <h3 class="font-title text-title-md text-on-surface mb-xs" data-i18n="footerSocialTitle">تابعونا</h3>
+            <div class="flex flex-col gap-sm">
+              <a href="https://www.facebook.com/p/Clinique-NIEMA-%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9-%D9%86%D8%B9%D9%85%D8%A9-61573037458023/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-xs font-body text-body-sm text-on-surface-variant hover:text-primary">
+                <span class="material-symbols-outlined text-label-lg text-primary" aria-hidden="true">public</span>
+                <span>Facebook — Clinique NIEMA</span>
+              </a>
+              <a href="https://www.instagram.com/clinique_niema_blida/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-xs font-body text-body-sm text-on-surface-variant hover:text-primary">
+                <span class="material-symbols-outlined text-label-lg text-primary" aria-hidden="true">photo_camera</span>
+                <span>Instagram — @clinique_niema_blida</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-lg flex flex-col sm:flex-row items-center justify-between gap-sm text-center sm:text-start">
+          <p class="font-body text-body-sm text-on-surface-variant" data-i18n="footerCopy">© 2026 عيادة نعمة — NIEMA CLINIC. جميع الحقوق محفوظة.</p>
+          <p class="font-label text-label-sm text-on-surface-variant" data-i18n="footerAgency">مفهوم تصميمي أولي مقدم مجاناً من BITA Agency</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    let currentLang = 'ar';
+
+    const translations = {
+      ar: {
+        brandName: "عيادة نعمة",
+        brandSub: "NIEMA CLINIC • البليدة",
+        navHome: "الرئيسية",
+        navSpecialties: "التخصصات",
+        navAbout: "عن العيادة",
+        navContact: "اتصل بنا",
+        navCta: "احجز موعداً",
+        pageEyebrow: "نموذج أولي تفاعلي — Prototype",
+        pageTitle: "طلب موعد طبي",
+        pageIntro: "املأ المعلومات التالية، وسيتواصل معك فريق العيادة لتأكيد تفاصيل الموعد.",
+        labelName: "الاسم الكامل",
+        labelPhone: "رقم الهاتف",
+        labelSpecialty: "التخصص الطبي",
+        labelDate: "التاريخ المفضل",
+        labelPeriod: "الفترة المناسبة",
+        periodMorning: "صباحاً",
+        periodAfternoon: "مساءً",
+        labelMessage: "رسالة إضافية (اختياري)",
+        messageHint: "يرجى عدم إرسال أي معلومات طبية حساسة أو تشخيصات عبر هذا النموذج.",
+        privacyNote: "سيتم استخدام المعلومات المقدمة للتواصل معك بخصوص طلب الموعد فقط.",
+        submitBtn: "إرسال طلب الموعد",
+        submittingBtn: "جاري إرسال الطلب...",
+        optSelect: "اختر التخصص الطبي...",
+        optGeneral: "الطب العام — Médecine générale",
+        optPediatrics: "طب الأطفال — Pédiatrie",
+        optOrthopedics: "جراحة العظام — Orthopédie",
+        optDental: "طب الأسنان — Médecine dentaire",
+        optSurgery: "الجراحة العامة — Chirurgie générale",
+        successTitle: "تم استلام طلب الموعد",
+        successMsg: "تم إرسال طلبك بنجاح. سيتواصل معك فريق العيادة لتأكيد الموعد.",
+        newRequestBtn: "تقديم طلب آخر",
+        errorBannerTitle: "تعذر إرسال الطلب",
+        errorBannerDesc: "يرجى التحقق من الحقول المحددة باللون الأحمر والمحاولة مرة أخرى.",
+        errNameRequired: "يرجى إدخال الاسم الكامل.",
+        errPhoneRequired: "يرجى إدخال رقم الهاتف.",
+        errPhoneInvalid: "يرجى إدخال رقم هاتف جزائري صحيح (مثال: 0550093402 أو +213550093402).",
+        errSpecRequired: "يرجى اختيار التخصص الطبي.",
+        errDateRequired: "يرجى تحديد التاريخ المفضل.",
+        side1Title: "كيف يتم تأكيد الموعد؟",
+        side1Desc: "هذا النموذج يرسل طلب موعد مبدئي. يقوم فريق الاستقبال بمراجعة الطلب والاتصال بكم هاتفياً لتأكيد الموعد النهائي حسب التوافر.",
+        side2Title: "التواصل الهاتفي المباشر",
+        side2Desc: "يمكنكم أيضاً التواصل مع الاستقبال عبر الرقم الأولي:",
+        footerDesc: "تجربة رقمية مخصصة لتسهيل التعرف على تخصصات العيادة وطلب المواعيد الطبية في البليدة.",
+        footerNavTitle: "روابط سريعة",
+        footerContactTitle: "معلومات التواصل",
+        footerPrelim: "* بيانات أولية قيد التأكيد",
+        footerSocialTitle: "تابعونا",
+        footerCopy: "© 2026 عيادة نعمة — NIEMA CLINIC. جميع الحقوق محفوظة.",
+        footerAgency: "مفهوم تصميمي أولي مقدم مجاناً من BITA Agency"
+      },
+      fr: {
+        brandName: "NIEMA CLINIC",
+        brandSub: "عيادة نعمة • Blida",
+        navHome: "Accueil",
+        navSpecialties: "Spécialités",
+        navAbout: "La clinique",
+        navContact: "Contact",
+        navCta: "Prendre rendez-vous",
+        pageEyebrow: "Prototype interactif",
+        pageTitle: "Demande de rendez-vous",
+        pageIntro: "Remplissez les informations suivantes et l'équipe de la clinique vous contactera pour confirmer les détails du rendez-vous.",
+        labelName: "Nom complet",
+        labelPhone: "Numéro de téléphone",
+        labelSpecialty: "Spécialité médicale",
+        labelDate: "Date souhaitée",
+        labelPeriod: "Créneau souhaité",
+        periodMorning: "Matin",
+        periodAfternoon: "Après-midi",
+        labelMessage: "Message complémentaire (optionnel)",
+        messageHint: "Merci de ne pas transmettre d'informations médicales sensibles ou de diagnostics via ce formulaire.",
+        privacyNote: "Les informations fournies seront utilisées uniquement pour vous contacter au sujet de votre demande de rendez-vous.",
+        submitBtn: "Envoyer la demande",
+        submittingBtn: "Envoi en cours...",
+        optSelect: "Sélectionnez une spécialité...",
+        optGeneral: "Médecine générale — الطب العام",
+        optPediatrics: "Pédiatrie — طب الأطفال",
+        optOrthopedics: "Orthopédie — جراحة العظام",
+        optDental: "Médecine dentaire — طب الأسنان",
+        optSurgery: "Chirurgie générale — الجراحة العامة",
+        successTitle: "Demande enregistrée",
+        successMsg: "Votre demande a été envoyée. L'équipe de la clinique vous contactera pour confirmer votre rendez-vous.",
+        newRequestBtn: "Faire une autre demande",
+        errorBannerTitle: "Envoi impossible",
+        errorBannerDesc: "Veuillez vérifier les champs indiqués en rouge et réessayer.",
+        errNameRequired: "Veuillez saisir votre nom complet.",
+        errPhoneRequired: "Veuillez saisir votre numéro de téléphone.",
+        errPhoneInvalid: "Veuillez saisir un numéro algérien valide (ex : 0550093402 ou +213550093402).",
+        errSpecRequired: "Veuillez choisir une spécialité médicale.",
+        errDateRequired: "Veuillez sélectionner une date souhaitée.",
+        side1Title: "Comment est confirmé le rendez-vous ?",
+        side1Desc: "Ce formulaire transmet une demande préliminaire. L'équipe d'accueil vous contactera par téléphone pour confirmer le créneau final.",
+        side2Title: "Contact téléphonique direct",
+        side2Desc: "Vous pouvez également joindre l'accueil au numéro préliminaire :",
+        footerDesc: "Une expérience digitale dédiée à la présentation des spécialités et à la demande de rendez-vous à Blida.",
+        footerNavTitle: "Navigation",
+        footerContactTitle: "Coordonnées",
+        footerPrelim: "* Informations préliminaires à confirmer",
+        footerSocialTitle: "Réseaux sociaux",
+        footerCopy: "© 2026 NIEMA CLINIC — عيادة نعمة. Tous droits réservés.",
+        footerAgency: "Concept de design gratuit présenté par BITA Agency"
+      }
+    };
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      const html = document.documentElement;
+      html.lang = lang;
+      html.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      try { sessionStorage.setItem('niema_lang', lang); } catch (e) {}
+
+      const dict = translations[lang] || translations.ar;
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+
+      document.querySelectorAll('[data-placeholder-ar]').forEach((el) => {
+        el.placeholder = lang === 'ar' ? el.getAttribute('data-placeholder-ar') : el.getAttribute('data-placeholder-fr');
+      });
+
+      const arBtn = document.getElementById('btn-lang-ar');
+      const frBtn = document.getElementById('btn-lang-fr');
+      if (lang === 'ar') {
+        arBtn.className = 'px-md py-xs rounded-full font-label text-label-sm bg-primary text-on-primary transition-colors duration-state-change cursor-pointer';
+        frBtn.className = 'px-md py-xs rounded-full font-label text-label-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change cursor-pointer';
+        arBtn.setAttribute('aria-pressed', 'true');
+        frBtn.setAttribute('aria-pressed', 'false');
+      } else {
+        frBtn.className = 'px-md py-xs rounded-full font-label text-label-sm bg-primary text-on-primary transition-colors duration-state-change cursor-pointer';
+        arBtn.className = 'px-md py-xs rounded-full font-label text-label-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change cursor-pointer';
+        frBtn.setAttribute('aria-pressed', 'true');
+        arBtn.setAttribute('aria-pressed', 'false');
+      }
+    }
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const btn = document.getElementById('mobile-menu-toggle');
+      const isHidden = menu.hasAttribute('hidden');
+      if (isHidden) {
+        menu.removeAttribute('hidden');
+        btn.setAttribute('aria-expanded', 'true');
+      } else {
+        menu.setAttribute('hidden', '');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    }
+
+    function setFieldError(inputId, errorId, message) {
+      const input = document.getElementById(inputId);
+      const errorEl = document.getElementById(errorId);
+      if (message) {
+        input.setAttribute('aria-invalid', 'true');
+        input.classList.add('border-error');
+        errorEl.textContent = message;
+        errorEl.removeAttribute('hidden');
+      } else {
+        input.removeAttribute('aria-invalid');
+        input.classList.remove('border-error');
+        errorEl.textContent = '';
+        errorEl.setAttribute('hidden', '');
+      }
+    }
+
+    function isValidAlgerianPhone(raw) {
+      const cleaned = raw.replace(/[\s\-().]/g, '');
+      return /^(0[567]\d{8}|\+213[567]\d{8}|00213[567]\d{8})$/.test(cleaned);
+    }
+
+    function resetFormState() {
+      document.getElementById('form-success-state').setAttribute('hidden', '');
+      document.getElementById('appointment-form').removeAttribute('hidden');
+      document.getElementById('appointment-form').reset();
+      document.getElementById('form-error-banner').setAttribute('hidden', '');
+    }
+
+    document.getElementById('appointment-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const dict = translations[currentLang] || translations.ar;
+      let hasError = false;
+
+      const nameVal = document.getElementById('input-name').value.trim();
+      const phoneVal = document.getElementById('input-phone').value.trim();
+      const specVal = document.getElementById('input-specialty').value;
+      const dateVal = document.getElementById('input-date').value;
+
+      if (!nameVal) {
+        setFieldError('input-name', 'error-name', dict.errNameRequired);
+        hasError = true;
+      } else {
+        setFieldError('input-name', 'error-name', '');
+      }
+
+      if (!phoneVal) {
+        setFieldError('input-phone', 'error-phone', dict.errPhoneRequired);
+        hasError = true;
+      } else if (!isValidAlgerianPhone(phoneVal)) {
+        setFieldError('input-phone', 'error-phone', dict.errPhoneInvalid);
+        hasError = true;
+      } else {
+        setFieldError('input-phone', 'error-phone', '');
+      }
+
+      if (!specVal) {
+        setFieldError('input-specialty', 'error-specialty', dict.errSpecRequired);
+        hasError = true;
+      } else {
+        setFieldError('input-specialty', 'error-specialty', '');
+      }
+
+      if (!dateVal) {
+        setFieldError('input-date', 'error-date', dict.errDateRequired);
+        hasError = true;
+      } else {
+        setFieldError('input-date', 'error-date', '');
+      }
+
+      const errorBanner = document.getElementById('form-error-banner');
+      if (hasError) {
+        errorBanner.removeAttribute('hidden');
+        return;
+      }
+      errorBanner.setAttribute('hidden', '');
+
+      // Simulated loading state
+      const submitBtn = document.getElementById('submit-btn');
+      const submitLabel = document.getElementById('submit-label');
+      const submitIcon = document.getElementById('submit-icon');
+      submitBtn.disabled = true;
+      submitBtn.classList.add('opacity-60', 'cursor-not-allowed');
+      submitIcon.textContent = 'hourglass_top';
+      submitLabel.textContent = dict.submittingBtn;
+
+      setTimeout(function () {
+        submitBtn.disabled = false;
+        submitBtn.classList.remove('opacity-60', 'cursor-not-allowed');
+        submitIcon.textContent = 'send';
+        submitLabel.textContent = dict.submitBtn;
+
+        const specSelect = document.getElementById('input-specialty');
+        const specText = specSelect.options[specSelect.selectedIndex].text;
+        const periodVal = document.querySelector('input[name="timePeriod"]:checked').value;
+        const periodText = periodVal === 'morning' ? dict.periodMorning : dict.periodAfternoon;
+
+        const summaryBox = document.getElementById('summary-box');
+        summaryBox.innerHTML =
+          '<div><strong>' + dict.labelName + ':</strong> ' + nameVal + '</div>' +
+          '<div><strong>' + dict.labelPhone + ':</strong> <span dir="ltr">' + phoneVal + '</span></div>' +
+          '<div><strong>' + dict.labelSpecialty + ':</strong> ' + specText + '</div>' +
+          '<div><strong>' + dict.labelDate + ':</strong> <span dir="ltr">' + dateVal + '</span> (' + periodText + ')</div>';
+
+        document.getElementById('appointment-form').setAttribute('hidden', '');
+        document.getElementById('form-success-state').removeAttribute('hidden');
+      }, 650);
+    });
+
+    (function initPage() {
+      const today = new Date().toISOString().split('T')[0];
+      document.getElementById('input-date').setAttribute('min', today);
+
+      const params = new URLSearchParams(window.location.search);
+      const spec = params.get('specialty');
+      if (spec) {
+        const select = document.getElementById('input-specialty');
+        if (['general', 'pediatrics', 'orthopedics', 'dental', 'surgery'].includes(spec)) {
+          select.value = spec;
+        }
+      }
+
+      let saved = 'ar';
+      try { saved = sessionStorage.getItem('niema_lang') || 'ar'; } catch (e) {}
+      if (params.get('lang') === 'fr' || params.get('lang') === 'ar') {
+        saved = params.get('lang');
+      }
+      if (saved !== 'ar') setLanguage(saved);
+    })();
+  </script>
+
+
+</body></html>
